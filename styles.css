@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.app {
+  margin-top: 100px;
+}
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background: #34495e;
+  color: white;
+  cursor: pointer;
+}
+#weatherInfo {
+  margin-top: 20px;
+  font-size: 1.2em;
+}
+footer {
+  margin-top: 50px;
+  font-size: 0.9em;
+}
